@@ -9,7 +9,7 @@ keywords: agentic estate, estate engineering, agent orchestration, operating mod
 categories: [agents, ai, tooling]
 ---
 
-**TL;DR.** Since 2026-06-18 we have called our set of repos an *estate*. This post traces how it
+**TL;DR.** Since at least 2026-06-18 we have called our set of repos an *estate*. This post traces how it
 grew, from the 2025 eval repos through a spec pipeline that was taken apart into plugins,
 orchestrators and fetchers, and describes how one person steers it: goals set from the top,
 evidence traced from the bottom, intervention only on exceptions. Most of the steering model is
@@ -20,9 +20,10 @@ deliberately not built, and we say which parts and why.
 One repo with an agent in it is a tooling question. Many repos run by agents, with one human
 responsible for all of them, is a governance question: who sets the goals, what counts as done,
 and when does the human step in. We call the repo set an "estate" (the word has been in use in
-[qte77/qte77 since 2026-06-18][pr109]) and the layer that governs it
-*estate engineering*. The word "estate" is borrowed: the earliest outside use of "agent estate"
-we could date is [AvePoint, 2026-08-14][avepoint]. Naming this as an engineering layer is our own
+[qte77/qte77 since at least 2026-06-18][pr109]) and the layer that governs it
+*estate engineering*. We did not borrow the word: our use predates the earliest outside use of
+"agent estate" we could date, [AvePoint, 2026-08-14][avepoint]. Others may have used it earlier;
+web search cannot filter by date. Naming this as an engineering layer is our own
 proposal (2026-11-29), described in our
 [disciplines landscape][landscape] and not an established term.
 
@@ -82,7 +83,7 @@ written up against other work on loops and harnesses.
 
 ## 7. Steering: top-down goals, bottom-up evidence
 
-The operating model, first committed on 2026-06-30, has one human steer the estate from the top:
+The operating model, first committed on 2026-06-29, has one human steer the estate from the top:
 set goals, approve at a few high-leverage gates, re-prioritise. Objective evidence flows back from
 the bottom (code, story, spec, goal), so the operator steers by exception: intervene only when a
 signal leaves its expected band, instead of inspecting everything. The first commit of the goal
