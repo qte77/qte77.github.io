@@ -18,7 +18,7 @@ Types of changes:
 
 ### Added
 
-- `_drafts/estate-steering-and-orchestration.md`: unpublished draft on the qte77 estate lineage and
+- `_posts/2026-11-30-estate-steering-and-orchestration.md`: post on the qte77 estate lineage and
   steering model, with a light/dark image pair (`images/estate-lineage-{light,dark}.svg`) and
   `.img-light`/`.img-dark` rules in `assets/style.scss` that follow the theme toggle.
 - **Agent-native discovery at the origin root** — makes the estate's live agent-native demo (agenthud)
