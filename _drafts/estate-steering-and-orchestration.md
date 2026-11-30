@@ -127,11 +127,17 @@ is the yak-shave the model exists to prevent. The full record is in the
 - Dates in a lineage are easy to get wrong from memory (the CABIO year is an example), so
   check them against the API.
 
-**Next: a system of estates.** Our working term for steering many separately run estates, each
-with its own guardrails, KPIs and owner, instead of one. It is our own term, and we are still
-verifying the systems-engineering prior art (system of systems) before claiming anything about it.
+**Next: a system of estates.** This is our working term for steering several separately run
+estates, each with its own guardrails, KPIs and owner, instead of one. Systems engineering already
+has a name for that shape: a system of systems. The [SEBoK][sebok-sos], citing Maier (1998), treats
+operational and managerial independence of the parts as what sets one apart from a single large
+system, and ISO/IEC/IEEE [21839][iso-21839] covers its life cycle. We have not read Maier's paper
+itself, so the attribution rests on SEBoK. qte77 is still one owner's estate, so this level is a
+direction, not something we run yet.
 
 [pr109]: https://github.com/qte77/qte77/pull/109
+[sebok-sos]: https://sebokwiki.org/wiki/Systems_of_Systems_(SoS)
+[iso-21839]: https://www.iso.org/standard/71955.html
 [avepoint]: https://www.avepoint.com/topics/ai-agent-management
 [landscape]: https://github.com/qte77/ai-agents-research/blob/main/docs/sdlc-lcm/agentic-engineering-disciplines-landscape.md
 [opmodel]: https://github.com/qte77/qte77/blob/main/docs/operating-model.md
