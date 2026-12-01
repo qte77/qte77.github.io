@@ -38,7 +38,7 @@ Types of changes:
 - `_posts/2026-11-30-estate-steering-and-orchestration.md`: revised to lead with the steering model
   and what was shelved, fold the history into one section around the diagram, drop unverified
   relation claims and inside references, say "evidence" rather than "objective evidence", and cite
-  SEBoK without Maier.
+  SEBoK without Maier. Adds an "in practice" paragraph with the held-out decision-model check.
 - agenthud endpoints in `/.well-known/agent-card.json`, `/openapi.json`, `llms.txt` and its
   template now use the Worker's custom domain `agenthud-api.abizz.dev`; its `workers.dev` URL is off.
 - `_drafts/agent-natives-hackathon-idle-discovery.md`: drop the Worker's full `workers.dev` URL, which

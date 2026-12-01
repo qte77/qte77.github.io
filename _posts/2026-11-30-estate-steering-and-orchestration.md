@@ -43,6 +43,16 @@ The estate also steers by goals and by outside signals (merges into other people
 office outcomes such as an invoice paid), never by its own contribution graph. A full graph is an
 easy target, and aiming for it means making commits for the graph's sake.
 
+**In practice.** We are testing small decision models as a replacement for the chat-model call
+that triages papers for our research feed. A rule fixed before the first run picked each model's
+acting threshold on one week of labelled papers (W40). Before changing anything, agents labelled
+a later week (W48) in two blind passes, and we scored all three models on it. Ranking held up
+(ROC-AUC 0.93 to 0.95), but the threshold did not: at the W40 threshold, the most accurate model's acted
+answers were wrong 12 times in 78 instead of 4 in 90, all false accepts on borderline papers. The
+same rule now picks a stricter threshold that sends half the papers to review. One week of
+in-sample numbers would have made the W40 threshold look safe. The numbers and their limits are in
+our [decision-models landscape][decision-models].
+
 ## 3. What we shelved
 
 Before building, we ran an adversarial pass (2026-06-28) that conceded every advantage to
@@ -116,5 +126,6 @@ level is a direction, not something we run yet.
 [iso-21839]: https://www.iso.org/standard/71955.html
 [landscape]: https://github.com/qte77/ai-agents-research/blob/main/docs/sdlc-lcm/agentic-engineering-disciplines-landscape.md
 [opmodel]: https://github.com/qte77/qte77/blob/main/docs/operating-model.md
+[decision-models]: https://github.com/qte77/ai-agents-research/blob/main/docs/non-cc/reference/system-1-decision-models-landscape.md
 [lineage-light]: /images/estate-lineage-light.svg
 [lineage-dark]: /images/estate-lineage-dark.svg
