@@ -1,0 +1,20 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://qte77.github.io/.well-known/api-catalog",
+      "item": [
+        { "href": "https://agenthud-api.abizz.dev" }
+      ]
+    },
+    {
+      "anchor": "https://agenthud-api.abizz.dev",
+      "service-desc": [
+        { "href": "https://qte77.github.io/openapi.json", "type": "application/json" }
+      ],
+      "service-doc": [
+        { "href": "https://qte77.github.io/developers/", "type": "text/html" },
+        { "href": "https://qte77.github.io/agenthud-agui-a2ui/", "type": "text/html" }
+      ]
+    }
+  ]
+}

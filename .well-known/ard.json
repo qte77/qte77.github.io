@@ -1,0 +1,16 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:qte77.github.io:agenthud",
+      "displayName": "agenthud",
+      "type": "application/a2a-agent-card+json",
+      "url": "https://qte77.github.io/.well-known/agent-card.json",
+      "description": "Renders live A2UI interfaces from natural-language prompts and validates A2UI message batches, over A2A and MCP.",
+      "tags": ["a2ui", "a2a", "mcp"],
+      "representativeQueries": [
+        "Make a login card with an email field and a submit button.",
+        "Check this A2UI message batch for a missing root or dangling component references."
+      ]
+    }
+  ]
+}
