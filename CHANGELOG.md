@@ -18,6 +18,11 @@ Types of changes:
 
 ### Added
 
+- More agent discovery files at the origin root, each describing only what exists:
+  `/.well-known/api-catalog` (RFC 9727 linkset pointing at `/openapi.json`), `/.well-known/ard.json`
+  (ARD v0.91 manifest listing the agenthud agent card, validated against the spec's schema),
+  `/auth.md` (no credentials issued or required; the agenthud API's rate limits and browser-only
+  route) and a `/developers/` page listing the machine-readable entry points.
 - `_posts/2026-11-30-estate-steering-and-orchestration.md`: post on the qte77 estate lineage and
   steering model, with a light/dark image pair (`images/estate-lineage-{light,dark}.svg`) and
   `.img-light`/`.img-dark` rules in `assets/style.scss` that follow the theme toggle.
