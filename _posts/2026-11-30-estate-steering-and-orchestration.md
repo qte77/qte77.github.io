@@ -14,6 +14,22 @@ the top, evidence traced from the bottom, intervention only on exceptions. Most 
 model is deliberately not built, and we say which parts and why. Section 4 traces how the
 estate grew, from the 2025 eval repos to plugins, orchestrators and fetchers.
 
+**Update, 2026-12-29: the goal half of this is not running.** We checked the post against the
+repos. Most of the parts exist, but no goal has gone through them yet:
+
+- **Goals file:** [`goals.json`][goals-json] was created on 2026-04-27 with an empty goals list, and
+  no goal has been added since. The [issue to seed it][seed-issue] has been open since 2026-06-29.
+- **Eval gate:** it runs on pull requests in the qte77 repo, but only acts on one that closes an issue
+  labelled `goal`. No issue has that label, so it passes without checking an eval. That is zero
+  closed key-result cycles against the three we set as a condition for building more.
+- **`goal_id` on plans:** the plan schema has had the optional field since 2026-10-31. No plan sets it.
+- **Rollup:** it runs only by hand, and the [status page][status] says no goals are defined.
+- **Weekly exception query and its liveness test:** we found no script or scheduled job for either in
+  the qte77 repo or the two orchestrators.
+
+So read section 2 as the design, not as a description of a normal week. The next step is a human
+one: writing the first goals.
+
 ## 1. Why an estate, not a repo
 
 One repo with an agent in it is a tooling question. Many repos run by agents, with one human
@@ -24,23 +40,23 @@ own proposal (2026-11-29) described in our [disciplines landscape][landscape], n
 
 ## 2. Steering: top-down goals, bottom-up evidence
 
-The operating model, first committed on 2026-06-29, has one human steer the estate from the top:
-set goals, approve at a few high-leverage gates, re-prioritise. Evidence flows back from the
+The operating model, first committed on 2026-06-29, is designed to have one human steer the
+estate from the top: set goals, approve at a few high-leverage gates, re-prioritise. Evidence flows back from the
 bottom (code, story, spec, goal), so the operator steers by exception: intervene only when a
 signal leaves its expected band, instead of inspecting everything. The first commit of the goal
-operating loop followed on 2026-07-12. The loop is:
+operating loop followed on 2026-07-12. The loop, which no goal has gone through yet, is:
 
 ```text
 goal -> plan (goal_id) -> parallel fan-out across repos -> eval-gated PRs -> exception review
 ```
 
 Two details matter. An "exception" is a discrete, deterministic event, such as a key result with
-no passing eval past its horizon, a stalled issue or an unlinked PR, surfaced by a weekly query.
-It is not a statistical threshold. And silence has to mean on-track, not that the detector is
+no passing eval past its horizon, a stalled issue or an unlinked PR, to be surfaced by a weekly
+query that is not built yet. It is not a statistical threshold. And silence has to mean on-track, not that the detector is
 asleep, so the check needs its own liveness test.
 
-The estate also steers by goals and by outside signals (merges into other people's projects,
-office outcomes such as an invoice paid), never by its own contribution graph. A full graph is an
+The estate is also meant to steer by goals and by outside signals (merges into other people's
+projects, office outcomes such as an invoice paid), never by its own contribution graph. A full graph is an
 easy target, and aiming for it means making commits for the graph's sake.
 
 **In practice.** We are testing small decision models as a replacement for the chat-model call
@@ -124,6 +140,9 @@ level is a direction, not something we run yet.
 [pr109]: https://github.com/qte77/qte77/pull/109
 [sebok-sos]: https://sebokwiki.org/wiki/Systems_of_Systems_(SoS)
 [iso-21839]: https://www.iso.org/standard/71955.html
+[goals-json]: https://github.com/qte77/qte77/blob/main/goals.json
+[seed-issue]: https://github.com/qte77/qte77/issues/143
+[status]: https://github.com/qte77/qte77/blob/main/STATUS.md
 [landscape]: https://github.com/qte77/ai-agents-research/blob/main/docs/sdlc-lcm/agentic-engineering-disciplines-landscape.md
 [opmodel]: https://github.com/qte77/qte77/blob/main/docs/operating-model.md
 [decision-models]: https://github.com/qte77/ai-agents-research/blob/main/docs/non-cc/reference/system-1-decision-models-landscape.md
