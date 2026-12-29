@@ -48,7 +48,7 @@ categories: [ml, ai, coding, tools, list]
 - [FIGMA AI](www.figma.com/ai/ )
 - [Galileio AI](https://www.usegalileo.ai/)
 - [Magic Patterns](https://www.magicpatterns.com/)
-- [Superblocks](https://www.superblocks.com/)
+- [Superblocks](https://docs.superblocks.com/)
 - [TempoLabs](https://www.tempolabs.ai/)
 - [Uizard.io](https://uizard.io)
 - [v0](https://v0.dev/)
