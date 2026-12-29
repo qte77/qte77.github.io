@@ -180,6 +180,6 @@ family from `M115` and dispatches per platform.
 [marlin]: https://marlinfw.org/
 [klipper]: https://www.klipper3d.org/
 [uv]: https://docs.astral.sh/uv/
-[anycubic]: https://www.anycubic.com/
+[anycubic]: https://store.anycubic.com/
 [geeetech]: https://www.geeetech.com/
 [dlab]: https://www.dlabsci.com/
