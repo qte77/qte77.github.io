@@ -2,32 +2,33 @@
 layout: post
 title: "One Operator, Many Agent Repos: How the qte77 Estate Is Steered"
 description: >-
-  How one person steers a set of agent-run repos by exception, what we kept of
+  A design for one person steering a set of agent-run repos by exception, what we kept of
   that steering model, what we shelved, and how the estate grew.
-excerpt: How one person steers the qte77 repo set by exception, why most of the steering model is deliberately not built, and how the estate grew from the 2025 eval repos.
+excerpt: A design for one person steering the qte77 repo set by exception, why most of the steering model is deliberately not built, and how the estate grew from the 2025 eval repos.
 keywords: agentic estate, estate engineering, agent orchestration, operating model, eval-driven development, qte77
 categories: [agents, ai, tooling]
 ---
 
-**TL;DR.** One person steers a set of agent-run repos, which we call an *estate*: goals set from
+**TL;DR.** The design: one person steers a set of agent-run repos, which we call an *estate*: goals set from
 the top, evidence traced from the bottom, intervention only on exceptions. Most of the steering
 model is deliberately not built, and we say which parts and why. Section 4 traces how the
 estate grew, from the 2025 eval repos to plugins, orchestrators and fetchers.
 
 **Update, 2026-12-29: the goal half of this is not running.** We checked the post against the
-repos. Most of the parts exist, but no goal has gone through them yet:
+repos. Most parts of the small version we chose to build exist, but no goal has gone through them:
 
 - **Goals file:** [`goals.json`][goals-json] was created on 2026-04-27 with an empty goals list, and
-  no goal has been added since. The [issue to seed it][seed-issue] has been open since 2026-06-29.
-- **Eval gate:** it runs on pull requests in the qte77 repo, but only acts on one that closes an issue
-  labelled `goal`. No issue has that label, so it passes without checking an eval. That is zero
+  no goal has been added since.
+- **Eval gate:** it runs on pull requests in the qte77 repo, but only checks for an eval when one closes
+  an issue labelled `goal`. No issue has that label, so it has checked none so far. That is zero
   closed key-result cycles against the three we set as a condition for building more.
 - **`goal_id` on plans:** the plan schema has had the optional field since 2026-10-31. No plan sets it.
 - **Rollup:** it runs only by hand, and the [status page][status] says no goals are defined.
 - **Weekly exception query and its liveness test:** we found no script or scheduled job for either in
   the qte77 repo or the two orchestrators.
 
-So read section 2 as the design, not as a description of a normal week. The next step is a human
+So read the goal loop in section 2 as the design, not as a description of a normal week. The
+"In practice" check at the end of that section did happen. The next step is a human
 one: writing the first goals.
 
 ## 1. Why an estate, not a repo
@@ -52,7 +53,7 @@ goal -> plan (goal_id) -> parallel fan-out across repos -> eval-gated PRs -> exc
 
 Two details matter. An "exception" is a discrete, deterministic event, such as a key result with
 no passing eval past its horizon, a stalled issue or an unlinked PR, to be surfaced by a weekly
-query that is not built yet. It is not a statistical threshold. And silence has to mean on-track, not that the detector is
+query, which the repos do not have yet. It is not a statistical threshold. And silence has to mean on-track, not that the detector is
 asleep, so the check needs its own liveness test.
 
 The estate is also meant to steer by goals and by outside signals (merges into other people's
@@ -141,7 +142,6 @@ level is a direction, not something we run yet.
 [sebok-sos]: https://sebokwiki.org/wiki/Systems_of_Systems_(SoS)
 [iso-21839]: https://www.iso.org/standard/71955.html
 [goals-json]: https://github.com/qte77/qte77/blob/main/goals.json
-[seed-issue]: https://github.com/qte77/qte77/issues/143
 [status]: https://github.com/qte77/qte77/blob/main/STATUS.md
 [landscape]: https://github.com/qte77/ai-agents-research/blob/main/docs/sdlc-lcm/agentic-engineering-disciplines-landscape.md
 [opmodel]: https://github.com/qte77/qte77/blob/main/docs/operating-model.md

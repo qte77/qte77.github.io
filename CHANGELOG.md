@@ -41,8 +41,8 @@ Types of changes:
 ### Changed
 
 - Estate steering post: dated note (2026-12-29) on which steering parts are dormant (no goals set,
-  so the eval gate, `goal_id` link and rollup have nothing to act on; weekly exception query not
-  built), and section 2 now words them as design.
+  so the eval gate, `goal_id` link and rollup have nothing to act on; no weekly
+  exception query found), and section 2 now words them as design.
 - `_posts/2026-11-30-estate-steering-and-orchestration.md`: revised to lead with the steering model
   and what was shelved, fold the history into one section around the diagram, drop unverified
   relation claims and inside references, say "evidence" rather than "objective evidence", and cite
