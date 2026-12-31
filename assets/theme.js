@@ -15,7 +15,7 @@
   // the accessible name uses the word via aria-label/title below.
   var GLYPH = { auto: '◐', light: '○', dark: '●' };
 
-  function current() {
+  function stored() {
     try {
       var t = localStorage.getItem('theme');
       return (t === 'light' || t === 'dark') ? t : 'auto';
@@ -24,7 +24,11 @@
     }
   }
 
+  // Kept in memory too, so the toggle still cycles when storage is blocked.
+  var active = stored();
+
   function apply(mode) {
+    active = mode;
     if (mode === 'light' || mode === 'dark') {
       root.setAttribute('data-theme', mode);
     } else {
@@ -42,10 +46,10 @@
     btn.title = 'Color theme: ' + WORD[mode];
   }
 
-  apply(current());
+  apply(active);
 
   btn.addEventListener('click', function () {
-    var next = ORDER[(ORDER.indexOf(current()) + 1) % ORDER.length];
+    var next = ORDER[(ORDER.indexOf(active) + 1) % ORDER.length];
     apply(next);
     // Only on click: apply() also runs on page load, which must stay silent.
     if (status) status.textContent = 'Theme set to ' + WORD[next];
