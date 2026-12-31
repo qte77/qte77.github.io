@@ -12,8 +12,11 @@ on:
 
 permissions:
   contents: read
-  issues: write  # required at workflow startup by reusable notify job (even when unused)
+  issues: write  # for the reusable notify job, which opens an issue when the weekly run fails
 
 jobs:
   lint:
     uses: qte77/.github/.github/workflows/lint-md-links.yml@5dfff1f73ac7241ef37b6103e04d2a8373ff68a4  # 2026-04-27
+    with:
+      # Only the weekly run: push and PR failures already show on the commit.
+      notify_on_failure: ${{ github.event_name == 'schedule' }}
