@@ -37,7 +37,7 @@ categories: [ml, ai, coding, tools, list]
 - [lovable.dev](https://lovable.dev/)
 - [heyboss.xyz](https://heyboss.xyz)
 - [replit.com](https://replit.com/)
-- [smolagents.org](https://smolagents.org) (simple full-stack builder on home page)
+- smolagents.org (simple full-stack builder on home page)
 - [softgen.ai](https://softgen.ai/)
 - [Xcode](https://developer.apple.com/xcode/) (Apple)
 
