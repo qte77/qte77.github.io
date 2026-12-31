@@ -486,7 +486,20 @@ nav {
   font-weight: 300;
   letter-spacing: 1px;
   line-height: 1.4;
+  text-align: center;
+  white-space: nowrap;
   cursor: pointer;
+
+  // Reserve the widest label, whichever it is in the loaded font, so the button
+  // does not resize on toggle. Keep in step with GLYPH and WORD in theme.js.
+  &::before {
+    content: "◐ Auto\A ○ Light\A ● Dark";
+    display: block;
+    height: 0;
+    overflow: hidden;
+    visibility: hidden;
+    white-space: pre;
+  }
 
   &:hover {
     color: var(--link);

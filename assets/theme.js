@@ -5,6 +5,7 @@
 (function () {
   var root = document.documentElement;
   var btn = document.getElementById('theme-toggle');
+  var status = document.getElementById('theme-status');
   if (!btn) return;
 
   var ORDER = ['auto', 'light', 'dark'];
@@ -46,5 +47,7 @@
   btn.addEventListener('click', function () {
     var next = ORDER[(ORDER.indexOf(current()) + 1) % ORDER.length];
     apply(next);
+    // Only on click: apply() also runs on page load, which must stay silent.
+    if (status) status.textContent = 'Theme set to ' + WORD[next];
   });
 })();

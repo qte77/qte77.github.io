@@ -52,6 +52,11 @@ Types of changes:
 - `_drafts/agent-natives-hackathon-idle-discovery.md`: drop the Worker's full `workers.dev` URL, which
   exposed the Cloudflare account's subdomain; the draft now points to the source repo's README.
 
+### Fixed
+
+- `_layouts/default.html`, `assets/theme.js`, `assets/style.scss`: the theme toggle announces each
+  change to screen readers and keeps the same width in all three states (#50).
+
 ## [1.0.0] - 2026-06-19
 
 Decoupled from the upstream Reverie fork into a standalone, first-party theme.
