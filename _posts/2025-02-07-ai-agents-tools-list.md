@@ -24,7 +24,7 @@ categories: [ml, ai, agents, tools,list]
 - [LangGraph (LangChain)](https://langchain-ai.github.io/langgraph/)
 - [Lyzr](https://www.lyzr.ai/)
 - [pydantic-ai](https://ai.pydantic.dev)
-- [smolagents (Hugging Face)](https://smolagents.org/)
+- [smolagents (Hugging Face)](https://huggingface.co/docs/smolagents/index)
 
 ## Research-Agents
 
