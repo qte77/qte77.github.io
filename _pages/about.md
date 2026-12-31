@@ -11,14 +11,15 @@ work.
 ## The qte77 estate
 
 My public repos are run as one estate, under a governed operating model rather
-than project by project. Goals steer the work top-down, evals trace what was
-achieved bottom-up, and agents propose while a human approves. It is built in
-the open: the [goal status](https://github.com/qte77/qte77/blob/main/STATUS.md)
+than project by project. Agents propose and a human approves. By design, goals
+steer the work top-down and evals trace what was achieved bottom-up; that half
+has only just started, with first goals set and none achieved as of
+2026-12-31. It is built in the open: the [goal status](https://github.com/qte77/qte77/blob/main/STATUS.md)
 shows how far each goal is, and the
 [operating model](https://github.com/qte77/qte77/blob/main/docs/operating-model.md)
 explains the design. The post
 [Estate steering and orchestration](/estate-steering-and-orchestration/) tells
-how it got there and which parts are still early.
+how it got there and which parts were not yet running when it was written.
 
 ## Where to find things
 
