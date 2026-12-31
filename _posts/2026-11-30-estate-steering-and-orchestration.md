@@ -31,6 +31,10 @@ So read the goal loop in section 2 as the design, not as a description of a norm
 "In practice" check at the end of that section did happen. The next step is a human
 one: writing the first goals.
 
+**Update, 2026-12-31: the first two goals are set.** `goals.json` now holds two goals with one key result
+each, and the [status page][status] lists them. Neither key result is closed yet, so the loop is still
+unproven.
+
 ## 1. Why an estate, not a repo
 
 One repo with an agent in it is a tooling question. Many repos run by agents, with one human

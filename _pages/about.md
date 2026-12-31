@@ -29,7 +29,7 @@ how it got there and which parts were not yet running when it was written.
 - **Orchestrator** — [polyforge-orchestrator](https://github.com/qte77/polyforge-orchestrator):
   coordinates parallel Claude Code agents across the polyrepo.
 - **Plugins** — [claude-code-plugins](https://github.com/qte77/claude-code-plugins):
-  25 plugins, 60 skills, 2 agents — extracted from production workflows.
+  plugins, skills and agents extracted from production workflows.
 - **All repos** — [github.com/qte77](https://github.com/qte77).
 
 ## Topics here
