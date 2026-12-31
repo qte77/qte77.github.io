@@ -43,7 +43,7 @@ nf4_config = BitsAndBytesConfig(
  * HF PEFT LoRA int8 [Finetune-opt-bnb-peft.ipynb](https://colab.research.google.com/drive/1jCkpikz0J2o20FBQmYmAGdiKmJGOMo-o?usp=sharing)
 * HF [Accelerate MP multi-GPUs/TPU/fp16](https://github.com/huggingface/accelerate)
   * wraps `torch.distributed.run`
-* Nvidia [amp: Automatic Mixed Precision](https://github.com/NVIDIA/apex/tree/master/apex/amp)
+* PyTorch [amp: Automatic Mixed Precision](https://docs.pytorch.org/docs/stable/amp.html)
 * Microsoft [DeepSpeed CPU offloading](https://www.deepspeed.ai/tutorials/zero-offload/)
   * [HF DeepSpeed integration]( https://huggingface.co/transformers/v4.10.1/main_classes/deepspeed.html)
 * HF [Utilities for Image Processors](https://huggingface.co/docs/transformers/internal/image_processing_utils)

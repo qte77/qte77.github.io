@@ -7,7 +7,7 @@ categories: [writeup, transformer, segformer, difficulties, errors]
 
 # Difficulties while working on a PoC
 
-This is a writup to difficulties and errors encountered while working on a [SegFormer PoC workbook](https://github.com/qte77/SegFormerQuantization/blob/main/PoC/hf_segformer_PoC.ipynb).
+This is a writup to difficulties and errors encountered while working on a [SegFormer PoC workbook](https://github.com/qte77/SegFormerQuantization-legacy/blob/83f88377cac7234ec10a102b906dc12cb2c31d4e/PoC/hf_segformer_PoC.ipynb).
 
 # Model
 

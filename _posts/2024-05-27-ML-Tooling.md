@@ -22,7 +22,7 @@ categories: [ml, tools]
 - [Microsoft ML.NET AutoML](https://learn.microsoft.com/en-us/dotnet/machine-learning/how-to-guides/how-to-use-the-automl-api)
 - Hyperscaler
   - [Vertex AI - Google AI Tables](https://cloud.google.com/vertex-ai/docs/beginner/beginners-guide)
-  - [AWS Sagemaker](https://aws.amazon.com/machine-learning/automl/)
+  - [AWS Sagemaker](https://aws.amazon.com/sagemaker/ai/autopilot/)
   - [Azure AutoML](https://azure.microsoft.com/products/machine-learning/automatedml)
 - Also
   - [rminer](https://rdrr.io/cran/rminer)
@@ -46,7 +46,7 @@ categories: [ml, tools]
 
 # FE
 
-- [Featuretools](https://www.featuretools.com/)
+- [Featuretools](https://featuretools.alteryx.com/en/stable/)
 - [OpenFE](https://github.com/IIIS-Li-Group/OpenFE)
   - [qte77/OpenFE fork](https://github.com/qte77/OpenFE)
 - [AutoGluon Tabular - Feature Engineering](https://auto.gluon.ai/stable/tutorials/tabular/tabular-feature-engineering.html)
@@ -78,7 +78,7 @@ categories: [ml, tools]
 
 # Exploratory Runtimes
 
-- [Google Colab](https://colabl.research.google.com)
+- [Google Colab](https://colab.research.google.com)
 - [AWS Sagemaker Studio](https://aws.amazon.com/sagemaker/studio/)
 - [sklearn lab - Jupyter Lite](https://scikit-learn.org/stable/lite/lab/)
 - [Try Jupyter](https://jupyter.org/try)

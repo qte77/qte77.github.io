@@ -22,7 +22,7 @@ Using [Nvidia SegFormer (b0-sized) encoder pre-trained-only](https://huggingface
 
 ## Task 
 
-Using `scene-parsing` with Dataset [scene_parse_150](https://huggingface.co/datasets/scene_parse_150), a subset of [semantic segmentation dataset](https://paperswithcode.com/task/semantic-segmentation) [MIT ADE20k](https://paperswithcode.com/sota/semantic-segmentation-on-ade20k)
+Using `scene-parsing` with Dataset [scene_parse_150](https://huggingface.co/datasets/zhoubolei/scene_parse_150), a subset of [semantic segmentation dataset](https://paperswithcode.com/task/semantic-segmentation) [MIT ADE20k](https://paperswithcode.com/sota/semantic-segmentation-on-ade20k)
 
   * "segment the whole image densely into semantic classes (image regions), where each pixel is assigned a class label"
   * "mean of the pixel-wise accuracy and class-wise IoU as the final score"
