@@ -43,6 +43,8 @@ Types of changes:
 
 ### Changed
 
+- `_pages/about.md`: no plugin and skill counts, which had gone out of date.
+- Estate steering post: dated note (2026-12-31) that the first two goals are set.
 - CI: `lint-actions.yml` checks the workflows with actionlint, yamllint and zizmor; `llms-txt.yaml`
   no longer leaves the checkout token in the git config (#53).
 - Estate steering post: dated note (2026-12-29) on which steering parts are dormant (no goals set,
@@ -59,6 +61,7 @@ Types of changes:
 
 ### Fixed
 
+- Dead links in older posts are repaired or unlinked, and their `lychee.toml` excludes removed (#73).
 - `_layouts/default.html`, `assets/theme.js`, `assets/style.scss`: the theme toggle announces each
   change to screen readers and keeps the same width in all three states (#50).
 
