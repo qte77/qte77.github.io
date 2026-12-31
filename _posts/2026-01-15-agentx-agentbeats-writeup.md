@@ -106,18 +106,16 @@ straightforward:
 The complete agentic graph benchmark architecture is visualized below, showing
 the full evaluation pipeline from trace capture through multi-tier scoring:
 
-![Agentic Graph Benchmark Architecture](images/RDI-AgentX-Architecture-light.png)
+![Agentic Graph Benchmark Architecture](/images/RDI-AgentX-Architecture-light.png)
 
 We validated the framework on a baseline purple agent across 5 independent
 runs, achieving **perfect reproducibility** (0% variance across all metrics).
 This isn't just about proving correctness—it demonstrates that our evaluation
 is stable and fair for comparing different agent implementations.
 
-Deployment is containerized via Docker, with results integrating directly into
-the [AgentBeats
-leaderboard](https://github.com/qte77/RDI-AgentX-AgentBeats-Competition-Leaderboard)
-for transparent comparison. The agent is registered at
-[agentbeats.dev/qte77/graphjudge](https://agentbeats.dev/qte77/graphjudge).
+Deployment is containerized via Docker. For the competition, results fed into
+the AgentBeats leaderboard for transparent comparison, and the agent was
+registered on agentbeats.dev as `qte77/graphjudge`.
 
 ## Why This Matters
 
@@ -220,13 +218,8 @@ graph-based coordination benchmark in AgentBeats).
 
 ---
 
-**Agent Registry**: [agentbeats.dev/qte77/graphjudge](https://agentbeats.dev/qte77/graphjudge)
-
 **Repository**:
-[github.com/qte77/RDI-AgentX-AgentBeats-Competition](https://github.com/qte77/RDI-AgentX-AgentBeats-Competition)
-
-**Leaderboard**:
-[github.com/qte77/RDI-AgentX-AgentBeats-Competition-Leaderboard](https://github.com/qte77/RDI-AgentX-AgentBeats-Competition-Leaderboard)
+[github.com/qte77/RDI-AgentBeats-MAS-GraphJudge](https://github.com/qte77/RDI-AgentBeats-MAS-GraphJudge)
 
 **References**:
 [Competition Page](https://rdi.berkeley.edu/agentx-agentbeats) |

@@ -21,8 +21,8 @@ categories: [ml, ai, coding, tools, list]
 - [idx.dev](https://idx.dev/), idx.google.com
 - [onlook.com](https://onlook.com), cursor for designers
 - [warp.dev](https://www.warp.dev/)
-- [WindSurf](https://windsurfai.org/) by Codium
-- [zed.dev](zed.dev/ai)
+- WindSurf by Codium
+- [zed.dev](https://zed.dev/ai)
 
 ## Infrastructure
 
@@ -33,7 +33,7 @@ categories: [ml, ai, coding, tools, list]
 - [bolt.diy ](https://bolt.diy)
 - [bolt.new](https://bolt.new)
 - [Bubble](https://bubble.io/)
-- [Builder.ai](https://www.builder.ai/)
+- Builder.ai
 - [lovable.dev](https://lovable.dev/)
 - [heyboss.xyz](https://heyboss.xyz)
 - [replit.com](https://replit.com/)
@@ -45,7 +45,7 @@ categories: [ml, ai, coding, tools, list]
 
 - [a0](https://a0.dev/)
 - [buzzy.buzz](https://www.buzzy.buzz/)
-- [FIGMA AI](www.figma.com/ai/ )
+- [FIGMA AI](https://www.figma.com/ai/)
 - [Galileio AI](https://www.usegalileo.ai/)
 - [Magic Patterns](https://www.magicpatterns.com/)
 - [Superblocks](https://docs.superblocks.com/)

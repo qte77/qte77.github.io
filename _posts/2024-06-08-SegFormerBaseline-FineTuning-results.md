@@ -7,7 +7,7 @@ categories: [writeup, segformer, quantization, results]
 
 # Resultes fine-tuning pre-trained SegFormer
 
-- [SegFormer-fine-tune-half-baseline.py](https://github.com/qte77/SegFormerQuantization/edit/main/PoC/SegFormer-fine-tune-half-baseline.py)
+- [SegFormer-fine-tune-half-baseline.py](https://github.com/qte77/SegFormerQuantization-legacy/blob/dccd02c7d945e40840df4f238a6071b54b7fe081/PoC/SegFormer-fine-tune-half-baseline.py)
 - Model specs
   - [original pre-trained mit-b0]( https://huggingface.co/nvidia/mit-b0)
   - fined (fine-tuned)
