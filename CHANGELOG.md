@@ -43,6 +43,8 @@ Types of changes:
 
 ### Changed
 
+- CI: `lint-actions.yml` checks the workflows with actionlint, yamllint and zizmor; `llms-txt.yaml`
+  no longer leaves the checkout token in the git config (#53).
 - Estate steering post: dated note (2026-12-29) on which steering parts are dormant (no goals set,
   so the eval gate, `goal_id` link and rollup have nothing to act on; no weekly
   exception query found), and section 2 now words them as design.

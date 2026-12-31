@@ -1,0 +1,16 @@
+---
+name: Lint Actions
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    uses: qte77/.github/.github/workflows/lint-actions.yml@9b5b41fe203c238a27c04d74c8cc953a92087015  # v0.1.9
