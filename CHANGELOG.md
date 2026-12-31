@@ -61,6 +61,8 @@ Types of changes:
 
 - `_layouts/default.html`, `assets/theme.js`, `assets/style.scss`: the theme toggle announces each
   change to screen readers and keeps the same width in all three states (#50).
+- `assets/theme.js`: the theme toggle still cycles through all three states when the browser blocks
+  storage; before, every click gave Light.
 
 ## [1.0.0] - 2026-06-19
 
