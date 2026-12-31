@@ -8,6 +8,18 @@ I'm **qte77**. I build agentic dev infrastructure, reusable GitHub Actions,
 document pipelines, and lab automation. This blog publishes notes from that
 work.
 
+## The qte77 estate
+
+My public repos are run as one estate, under a governed operating model rather
+than project by project. Goals steer the work top-down, evals trace what was
+achieved bottom-up, and agents propose while a human approves. It is built in
+the open: the [goal status](https://github.com/qte77/qte77/blob/main/STATUS.md)
+shows how far each goal is, and the
+[operating model](https://github.com/qte77/qte77/blob/main/docs/operating-model.md)
+explains the design. The post
+[Estate steering and orchestration](/estate-steering-and-orchestration/) tells
+how it got there and which parts are still early.
+
 ## Where to find things
 
 - **Framework** — [qte77/qte77](https://github.com/qte77/qte77): polyrepo

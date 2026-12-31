@@ -22,8 +22,10 @@
 {% endif %}{% endunless %}
 
 {% comment %} Extended JSON-LD (schema breadth for AI search / GEO): agenthud as a SoftwareApplication.
-Homepage only — jekyll-seo-tag already emits Person + WebSite, so this adds a distinct type. {% endcomment %}
+Homepage only — jekyll-seo-tag already emits Person + WebSite, so this adds a distinct type.
+The Markdown alternate is homepage-only too: llms.txt summarises the site, not each post. {% endcomment %}
 {% if page.url == '/' %}
+<link rel="alternate" type="text/markdown" title="llms.txt" href="/llms.txt">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
