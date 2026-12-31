@@ -18,6 +18,9 @@ Types of changes:
 
 ### Added
 
+- `_pages/about.md`, `.github/templates/llms.txt.tpl`: what the qte77 estate is and how it is steered,
+  with links to the operating model, goal status and `/developers/` (#57).
+- `_includes/meta.html`: a `text/markdown` alternate link from the homepage to `/llms.txt` (#60).
 - More agent discovery files at the origin root, each describing only what exists:
   `/.well-known/api-catalog` (RFC 9727 linkset pointing at `/openapi.json`), `/.well-known/ard.json`
   (ARD v0.91 manifest listing the agenthud agent card, validated against the spec's schema),

@@ -4,7 +4,10 @@
 
 ## About
 
-- [About](https://qte77.github.io/about/): owner, ecosystem map, topics
+- [About](https://qte77.github.io/about/): owner, the qte77 estate, ecosystem map, topics
+- [Operating model](https://github.com/qte77/qte77/blob/main/docs/operating-model.md): qte77 is a governed operating model for an agentic estate; by design, goals steer top-down and evals trace achievement bottom-up; built in the open, with parts not running yet
+- [Goal status](https://github.com/qte77/qte77/blob/main/STATUS.md): current goals and how far each one is
+- [Developers](https://qte77.github.io/developers/): machine-readable entry points on this site
 - [README](https://raw.githubusercontent.com/qte77/qte77.github.io/master/README.md): repo metadata, theme attribution
 
 ## Agent-native
