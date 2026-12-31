@@ -38,7 +38,7 @@ and
 `RuntimeError: Input type (float) and bias type (c10::Half) should be the same`
 
 * Error when training int8 and int4 w/o adopting input
-* [PyTorch cpp c10::Half](https://github.com/pytorch/pytorch/blob/main/c10/util/Half.h), [Introducing the Half type!](https://devblogs.microsoft.com/dotnet/introducing-the-half-type/), [Numpy Data types](https://numpy.org/doc/stable/user/basics.types.html)
+* [PyTorch cpp c10::Half](https://github.com/pytorch/pytorch/blob/main/torch/headeronly/util/Half.h), [Introducing the Half type!](https://devblogs.microsoft.com/dotnet/introducing-the-half-type/), [Numpy Data types](https://numpy.org/doc/stable/user/basics.types.html)
 * Solution: `collate_fn` with `tensor.half()`
 
 `ValueError: The model you want to train is loaded in 8-bit precision.  if you want to fine-tune an 8-bit model, please make sure that you have installed bitsandbytes>=0.37.2.`

@@ -113,9 +113,9 @@ runs, achieving **perfect reproducibility** (0% variance across all metrics).
 This isn't just about proving correctness—it demonstrates that our evaluation
 is stable and fair for comparing different agent implementations.
 
-Deployment is containerized via Docker, with results integrating directly into
-the AgentBeats leaderboard for transparent comparison. The agent was registered
-on agentbeats.dev as `qte77/graphjudge`.
+Deployment is containerized via Docker. For the competition, results fed into
+the AgentBeats leaderboard for transparent comparison, and the agent was
+registered on agentbeats.dev as `qte77/graphjudge`.
 
 ## Why This Matters
 
