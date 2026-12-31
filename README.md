@@ -7,12 +7,33 @@ accompanying the work at [github.com/qte77](https://github.com/qte77).
 
 ## Build
 
-Standard Jekyll on GitHub Pages. To preview locally:
+Jekyll, built by GitHub Pages from `master`. To preview locally (there is no
+Gemfile; the `github-pages` gem brings the versions Pages uses):
 
 ```bash
-bundle install
-bundle exec jekyll serve
+gem install github-pages
+jekyll serve --baseurl ""
 ```
+
+`--baseurl ""` is needed because `_config.yml` sets it to `/`, which gives
+`//assets/...` links locally. The site needs no environment variables or keys.
+
+## Checks
+
+CI lints the Markdown and checks every link on pull requests. Locally:
+
+```bash
+markdownlint-cli2 "README.md" "_posts/<your-post>.md"
+lychee "**/*.md"
+```
+
+Fix or unlink a dead link rather than adding it to `lychee.toml`.
+
+## Machine-readable files
+
+[/developers/](https://qte77.github.io/developers/) lists them. Do not edit
+`llms.txt` by hand: change `.github/templates/llms.txt.tpl`, and a workflow
+opens a pull request with the new file.
 
 ## Theme
 
