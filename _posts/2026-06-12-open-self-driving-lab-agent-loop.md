@@ -10,7 +10,9 @@ image: /images/agent-loop-diagram.png
 categories: [agents, ml, biolab, automation]
 ---
 
-**TL;DR.** We build autonomous, self-evaluating agent systems. We are now building the hardest version of that idea — an open, sub-$1k self-driving lab whose goal is a closed `perceive → decide → act → record` loop an agent runs unattended. Being honest about stage is part of the point: today the **motion layer ships** (a working pipetting gantry, hardware-validated — [`i3mega-pipettebot`][pipettebot]) and our **software-side evaluation framework is real** ([`Agents-eval`][agents-eval]); the **closed, agent-decided loop is the next step** — not a result we are reporting. This post is the thesis and the plan, with the one piece that already works. The AI scientist's missing half is not the science model; it is the agent: autonomous enough to execute, trustworthy enough to believe.
+**Update, 2027-01-01.** Two repos this post builds on are now archived and read-only: [`i3mega-pipettebot`][pipettebot] since 2026-09-17 and [`so101-biolab-automation`][so101] since 2026-11-24. The text below describes the state in June 2026.
+
+**TL;DR.** We build autonomous, self-evaluating agent systems. We are now building the hardest version of that idea — an open, sub-$1k self-driving lab whose goal is a closed `perceive → decide → act → record` loop an agent runs unattended. Being honest about stage is part of the point: today the **motion layer ships** (a working pipetting gantry, hardware-validated — [`i3mega-pipettebot`][pipettebot]) and our **software-side evaluation framework is real** ([`Agents-eval`][agents-eval], archived June 2026); the **closed, agent-decided loop is the next step** — not a result we are reporting. This post is the thesis and the plan, with the one piece that already works. The AI scientist's missing half is not the science model; it is the agent: autonomous enough to execute, trustworthy enough to believe.
 
 ![The target agent loop for a physical lab — perceive, decide, act, record — with honest per-step status][loop-diagram]
 
@@ -24,10 +26,10 @@ Software environments are forgiving. A physical lab is not — reagents run out,
 
 We are deliberate about not reporting results we do not have. Two things are genuinely shipped:
 
-- **The motion layer.** [`i3mega-pipettebot`][pipettebot] turns a ~$150 repurposed 3D printer into a pipetting gantry, with real aspirate/dispense demonstrated on hardware (i3 Mega and Geeetech A30), 121 tests, and tagged releases. It moves a pipette to any well and dispenses. That part works — [full build write-up][pipettebot-post].
+- **The motion layer.** [`i3mega-pipettebot`][pipettebot] turns a ~$150 repurposed 3D printer into a pipetting gantry, with real aspirate/dispense demonstrated on hardware (i3 Mega and Geeetech A30) and tagged releases. It moves a pipette to any well and dispenses. That part works — [full build write-up][pipettebot-post].
 - **The evaluation discipline, on the software side.** [`Agents-eval`][agents-eval] is our multi-agent evaluation framework — objective, multi-tier scoring of agent outputs. Our "do not trust an agent you cannot evaluate" stance is already code there, not aspiration.
 
-A third piece is scaffold, and we will call it that: [`so101-biolab-automation`][so101] runs its workflow layer in software stub-mode and ships an eLabFTW client module — but its own README opens with "PROTOTYPE — hardware untested, CAD approximate." It is not a validated robot yet.
+A third piece is scaffold, and we will call it that: [`so101-biolab-automation`][so101] runs its workflow layer in software stub-mode and ships an eLabFTW client module — but its own README opens with "PROTOTYPE" and says that "Hardware designs are untested, CAD dimensions are approximate". It is not a validated robot yet.
 
 This post also isn't about our computational discovery work — the in-silico side (docking, ADMET, molecular dynamics) runs separately. Here the focus is the harder, still-open half: closing an autonomous loop on a physical bench.
 
@@ -35,7 +37,7 @@ This post also isn't about our computational discovery work — the in-silico si
 
 The self-driving lab is a build in progress. The target loop, with honest status on each link:
 
-```
+```text
 perceive  →  our vision tooling reads the dye signal per well           [building]
 decide    →  an agent picks the next pipetting volumes from the read    [the core build — does not exist yet]
 act       →  the gantry pipettes those volumes                          [shipped]
@@ -43,7 +45,7 @@ record    →  reads + decisions stream to an eLabFTW notebook            [clien
             └─ repeat until the agent judges the plate converged        [the goal]
 ```
 
-The honest center of gravity is the **decide** step — an agent that picks volumes live from measurements instead of running a script. It is the piece we are building, and it does not exist yet; the perception it would read from — our own vision tooling, [CellPlateVision][cpv] (image-based plate perception) or [vlm-toolkit][vlm] (a YOLO-to-GGUF-VLM pipeline, currently draft, pre-`v0.1.0`) — still has to be pointed at the dye readout and wired in. The closed loop has not run. Our target for a successful run is to converge a well to within ±5% of a dye-signal target in three or fewer iterations, unattended — the goal we are building toward, not a measured result.
+The honest center of gravity is the **decide** step — an agent that picks volumes live from measurements instead of running a script. It is the piece we are building, and it does not exist yet; the perception it would read from — our own vision tooling, [CellPlateVision-Prototype][cpv] (so far, confluence estimation in round Petri dishes) or [vlm-toolkit][vlm] (a YOLO-to-GGUF-VLM pipeline, currently draft, pre-`v0.1.0`) — still has to be pointed at the dye readout and wired in. The closed loop has not run. Our target for a successful run is to converge a well to within ±5% of a dye-signal target in three or fewer iterations, unattended — the goal we are building toward, not a measured result.
 
 The testbed is food dye, read by camera: safe, vivid, fume-hood-free, and enough to prove the one thing that matters — that an agent can drive a measurement to a target without being told how. We are automation and agent engineers, not wet-lab scientists; our drug-discovery work is the separate computational pipeline noted above, and this physical lab loop makes no wet-lab assay claims — its testbed is food dye.
 
@@ -59,7 +61,7 @@ These are not solved; they are the design constraints we are building against:
 
 **When does the agent stop?** A premature stop wastes a plate; a late stop wastes reagent. The stopping condition has to be a judgment, not just a fixed threshold — "close enough" versus "converged."
 
-**How does it trust a measurement?** A single absorbance reading could be a bad drop, a bubble, or a real result. The agent should flag anomalies and request a re-read rather than accept noise as signal — hallucination detection, instantiated in hardware.
+**How does it trust a measurement?** A single dye reading could be a bad drop, a bubble, or a real result. The agent should flag anomalies and request a re-read rather than accept noise as signal — hallucination detection, instantiated in hardware.
 
 **How do you evaluate the run?** This is where [`Agents-eval`][agents-eval] comes in: the discipline of scoring an agent's decision trace, not just its final answer, is the part of our software work we intend to carry directly onto the bench. Bringing per-run cost accounting across is the same kind of carry-over — intent informed by our software agents, not a feature of this lab yet.
 
@@ -69,7 +71,7 @@ To be unambiguous about maturity:
 
 - The **closed loop has not run** end-to-end. Today is the start of the build.
 - **Shipped:** the gantry motion library; the software-side evaluation framework.
-- **Building:** dye-signal perception (perceive) via our own vision tooling — [CellPlateVision][cpv] or [vlm-toolkit][vlm] (the latter draft, pre-`v0.1.0`) — the agent that decides volumes (decide), the integration connecting them, and ELN logging wired into the loop.
+- **Building:** dye-signal perception (perceive) via our own vision tooling — [CellPlateVision-Prototype][cpv] or [vlm-toolkit][vlm] (the latter draft, pre-`v0.1.0`) — the agent that decides volumes (decide), the integration connecting them, and ELN logging wired into the loop.
 - The `so101` arm hardware is an **untested prototype**; a private plate-reader REST wrapper (`wallac-victor2-api`) is planned for the remote-instrument path and not a verifiable claim here.
 - Run-level decision-trace scoring and per-iteration cost tracking are **disciplines we bring from our software work** — applying them to this lab is intent, not yet implemented here.
 
@@ -83,7 +85,7 @@ If we close the loop, this is the space it fills — cheap, open, and *autonomou
 | Science Jubilee + pipette       | ~$900+ build   | yes         | no                   |
 | **This stack (target)**         | **sub-$1k**    | **yes**     | **the build goal**   |
 
-Managed cloud labs clear five figures a year and are still scripted, not agent-autonomous. The cost and openness are already true of the shipped gantry; the *autonomous decisions* column is exactly what the build is for. (Opentrons figure is vendor list; Jubilee is a community build estimate; verify locally.)
+Managed cloud labs clear five figures a year and are still scripted, not agent-autonomous. The cost and openness are already true of the shipped gantry; the *autonomous decisions* column is exactly what the build is for. (Opentrons figure is vendor list; Jubilee is an estimate, as the project pages we checked give no build total; verify locally.)
 
 ## Where this goes
 
@@ -97,7 +99,7 @@ This lab is not the drug-discovery pipeline — that runs separately, in silico.
 
 **Has the loop run yet?** No. The gantry ships and our evaluation framework is real; the closed, agent-decided loop is the next step. We do not report results we do not have.
 
-**What is actually built?** The pipetting gantry (hardware-validated) and the software-side evaluation framework. The colorimeter and the decide-agent are the next step.
+**What is actually built?** The pipetting gantry (hardware-validated) and the software-side evaluation framework. The camera-based perception and the decide-agent are the next step.
 
 **Is this drug discovery?** This lab loop is agent infrastructure — testbed is food dye, not assays. (Our computational discovery work runs as a separate in-silico track.)
 
@@ -114,7 +116,5 @@ This lab is not the drug-discovery pipeline — that runs separately, in silico.
 [pipettebot]: https://github.com/qte77/i3mega-pipettebot
 [pipettebot-post]: /pipettebot-sub-150-pipetting-robot/
 [so101]: https://github.com/qte77/so101-biolab-automation
-[cpv]: https://github.com/lambda-biolab/CellPlateVision
+[cpv]: https://github.com/Lambda-Biolab/CellPlateVision-Prototype
 [vlm]: https://github.com/qte77/vlm-toolkit
-[sj]: https://science-jubilee.readthedocs.io/en/latest/
-[ot2]: https://opentrons.com/products/ot-2-robot

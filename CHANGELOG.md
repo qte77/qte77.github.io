@@ -68,6 +68,9 @@ Types of changes:
   storage; before, every click gave Light.
 - `llms-txt.yaml` creates its commit through the GitHub API, so it is signed and the pull request
   can be merged (#82).
+- The three June 2026 posts (pipetting robot, lab agent loop, coding harness), checked against their
+  sources: unfinished parts are no longer described as working, archived and renamed repos are marked,
+  and sources that did not support their claim are replaced. The harness diagram is updated too (#51).
 
 ## [1.0.0] - 2026-06-19
 
