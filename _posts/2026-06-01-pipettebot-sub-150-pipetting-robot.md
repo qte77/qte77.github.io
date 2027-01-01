@@ -9,6 +9,10 @@ keywords: pipetting robot, lab automation, 3D printer hack, Anycubic i3 Mega, dP
 categories: [biolab, automation, hardware, python]
 ---
 
+**Update, 2027-01-01.** [`i3mega-pipettebot`][repo] (since 2026-09-17) and its companion
+[`so101-biolab-automation`][so101] (since 2026-11-24) are archived and read-only. The text
+below describes the state in June 2026; a few details were corrected on the day of this update.
+
 **TL;DR.** [`i3mega-pipettebot`][repo] turns a used [Anycubic][anycubic] i3
 Mega 3D printer plus a [DLAB][dlab] dPette+ electronic pipette into a
 disposable-tip 96-well pipetting robot. Total reference build: **~$150**.
@@ -32,10 +36,10 @@ open-source builds start near a grand. Pipettebot collapses the gap:
 | [Science Jubilee][sj] + OT-2 pipette toolhead    | ~$900+ build   | Disposable   | Python      |
 | [Opentrons OT-2][ot2]                            | from $15,950   | Disposable   | Python      |
 
-Sources: Opentrons price is the vendor list; Jubilee figure is a community
-build estimate anchored at the [Science Jubilee project][sj]
-([OT-2 pipette toolhead build][sj-pipette]). Used i3 Mega and dPette
-prices are market estimates from secondary listings (no canonical source —
+Sources: Opentrons price is the vendor list; Jubilee figure is an
+estimate, as the [Science Jubilee project][sj] and its
+[OT-2 pipette toolhead build][sj-pipette] give no build total. Used i3 Mega and new dPette
+prices are market estimates from listings (no canonical source —
 verify locally).
 
 Disposable tips matter: cross-contamination is the failure mode that kills
@@ -51,7 +55,7 @@ have a gantry that can move a tool to any (x, y, z) in the build volume.
 Firmware stays stock. No [Klipper][klipper] flash, no Marlin patch, no
 Arduino work. The PC is the host:
 
-```
+```text
 host (Python)
    │
    ├──→ /dev/ttyUSB0  ──→  Marlin (gantry, G-code over 250000 baud)
@@ -104,11 +108,12 @@ A pipetting robot is one node in a wet-lab loop — the motion layer of a
 larger, still-in-progress [self-driving-lab agent loop][agent-loop-post].
 Two siblings cover the gaps:
 
-- [`so101-biolab-automation`][so101] — dual SO-101 robot arm that
-  retrieves the used-tips bin from the deck after the i3 homes. The gantry
+- [`so101-biolab-automation`][so101] — a prototype dual SO-101 robot
+  arm, hardware untested, intended to retrieve the used-tips bin from the
+  deck after the i3 homes. The gantry
   is precise but rigid; the arm is flexible but less precise. Different
   failure modes, complementary.
-- [`CellPlateVision`][cpv] — image-based confluence estimation for round
+- [`CellPlateVision-Prototype`][cpv] — a prototype for image-based confluence estimation for round
   Petri dishes, with [eLabFTW][elabftw] ELN integration. Closes the loop
   on the *outcome* side: pipette → grow → image → measure → report.
   OpenCV / Cellpose / Fiji backends; Apache-2.0.
@@ -131,7 +136,7 @@ hosting buys you Python's ecosystem at near-zero motion-control cost.
 ## Why this matters
 
 A wet-lab person can stand up a working pipetting robot for the price of a
-used 3D printer and a used pipette. That's a different ceiling from "buy an
+used 3D printer and a new electronic pipette. That's a different ceiling from "buy an
 Opentrons or write a grant." Disposable tips solve the cross-contamination
 foot-gun. Python on a host PC means existing analysis code reaches the
 deck.
@@ -172,7 +177,7 @@ family from `M115` and dispatches per platform.
 [cycle-gif]: https://raw.githubusercontent.com/qte77/i3mega-pipettebot/main/assets/images/dpette%2Bi3_full_cycle.gif
 [driver]: https://github.com/Lambda-Biolab/dpette-usb-driver
 [so101]: https://github.com/qte77/so101-biolab-automation
-[cpv]: https://github.com/lambda-biolab/CellPlateVision
+[cpv]: https://github.com/Lambda-Biolab/CellPlateVision-Prototype
 [elabftw]: https://www.elabftw.net/
 [sj]: https://science-jubilee.readthedocs.io/en/latest/
 [sj-pipette]: https://science-jubilee.readthedocs.io/en/latest/building/pipette_tool.html
