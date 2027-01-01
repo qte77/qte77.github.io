@@ -72,7 +72,7 @@ To be unambiguous about maturity:
 - The **closed loop has not run** end-to-end. Today is the start of the build.
 - **Shipped:** the gantry motion library; the software-side evaluation framework.
 - **Building:** dye-signal perception (perceive) via our own vision tooling — [CellPlateVision-Prototype][cpv] or [vlm-toolkit][vlm] (the latter draft, pre-`v0.1.0`) — the agent that decides volumes (decide), the integration connecting them, and ELN logging wired into the loop.
-- The `so101` arm hardware is an **untested prototype**; a private plate-reader REST wrapper (`wallac-victor2-api`) is planned for the remote-instrument path and not a verifiable claim here.
+- The `so101` arm hardware is an **untested prototype**; a private plate-reader REST wrapper is planned for the remote-instrument path and not a verifiable claim here.
 - Run-level decision-trace scoring and per-iteration cost tracking are **disciplines we bring from our software work** — applying them to this lab is intent, not yet implemented here.
 
 ## The gap we're building into
