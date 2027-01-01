@@ -24,6 +24,10 @@ Reach for **agenthud** to turn a natural-language request into a safe, catalog-r
 
 ## Featured posts
 
+- [One Operator, Many Agent Repos: How the qte77 Estate Is Steered](https://qte77.github.io/estate-steering-and-orchestration/): a design for one person steering a set of agent-run repos by exception, and what was shelved
+- [Ledgerline — the Blocker Isn't Capability, It's the Audit Answer](https://qte77.github.io/ledgerline-governed-sync-agent/): hackathon build of a cross-system sync agent whose writes a human authorises first
+- [An Open Agentic Coding Harness](https://qte77.github.io/open-agentic-coding-harness/): how the open repos around Claude Code fit together: loop, plugins, senses, evaluator
+- [Building a Trustworthy Agent Loop for a Physical Lab](https://qte77.github.io/open-self-driving-lab-agent-loop/): the thesis and plan for an open, low-cost self-driving lab
 - [A $150 Pipetting Robot from a Stock 3D Printer](https://qte77.github.io/pipettebot-sub-150-pipetting-robot/): cheap lab automation via Anycubic i3 + DLAB dPette+, PC-as-host, Apache-2.0
 - [GraphJudge — Measuring How Agents Collaborate](https://qte77.github.io/agentx-agentbeats-writeup/): AgentBeats competition entry, graph-based MAS coordination assessment
 - [AI Agents-eval — Comprehensive Analysis](https://qte77.github.io/ai-agents-eval-comprehensive-analysis/): research MAS evaluation framework on PeerRead
