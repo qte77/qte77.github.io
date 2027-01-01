@@ -108,8 +108,9 @@ A pipetting robot is one node in a wet-lab loop — the motion layer of a
 larger, still-in-progress [self-driving-lab agent loop][agent-loop-post].
 Two siblings cover the gaps:
 
-- [`so101-biolab-automation`][so101] — dual SO-101 robot arm that
-  retrieves the used-tips bin from the deck after the i3 homes. The gantry
+- [`so101-biolab-automation`][so101] — a prototype dual SO-101 robot
+  arm, hardware untested, intended to retrieve the used-tips bin from the
+  deck after the i3 homes. The gantry
   is precise but rigid; the arm is flexible but less precise. Different
   failure modes, complementary.
 - [`CellPlateVision-Prototype`][cpv] — a prototype for image-based confluence estimation for round

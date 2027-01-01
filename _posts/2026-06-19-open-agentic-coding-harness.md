@@ -45,7 +45,7 @@ The five repos above don't stand alone:
 
 - [`ai-agents-research`][ai-research] (Mar 2026) — a continuously-updated field catalog of sandboxing, orchestration, and plugin patterns across coding agents; it explicitly links the recursion and eval repos and feeds them.
 - [`multi-tasking-quality-benchmark`][mtq] (Mar 2026) — is designed to correlate WakaTime activity with code-quality metrics, to ask whether session patterns (or human-vs-agent authorship) track quality.
-- [`learnings-ralphy`][learnings-ralphy] / [`research-ralphy`][research-ralphy] (Apr 2026) — "ralph offspring": experimental nodes, **not yet running end to end**, intended to distill learnings and implement newly-discovered Claude Code features via TDD, and to write results back to `ai-agents-research`.
+- [`learnings-ralphy`][learnings-ralphy] / [`research-ralphy`][research-ralphy] (Apr 2026) — "ralph offspring": experimental nodes, **not yet running end to end**, intended to turn our own learnings and the research collected in `ai-agents-research` into tested patches for the `ralph-loop` template.
 - [`Agents-eval`][agents-eval] (Jan 2025, archived June 2026) — the original PydanticAI multi-agent evaluation framework; the lineage this all descends from (see the earlier [eval write-ups][eval-posts] and the [AgentBeats GraphJudge post][agentbeats-post]).
 - [`context-engineering-template-legacy`][ctx-template] (Jul 2025) — the precursor: a BRD → PRD → implementation template that predates the formal loop.
 
@@ -108,7 +108,7 @@ Not a priority claim — the ideas, and most of the words, were others'. The hon
 
 **What is the "Ralph loop"?** An autonomous agent loop — pick a story, write a failing test, make it pass, refactor, validate, repeat — coined by Geoffrey Huntley (July 2025) and mainstream by year's end. `ralph-loop` is a Claude Code + TDD + git-worktree implementation of it.
 
-**Do I need all five repos?** No. The loop runs on its own; plugins, senses, recursion, and eval are independent layers you add as needed. They share one idea — Claude Code as the execution engine.
+**Do I need all five repos?** No. The loop runs on its own; plugins, senses, recursion, and eval are independent layers you add as needed (the eval once its runner exists). They share one idea — Claude Code as the execution engine.
 
 **Is this only useful for qte77's repos?** No. `ralph-loop` is a language-agnostic template (Python, embedded and TypeScript scaffolds ship; others are a `Makefile.<lang>` away), `claude-code-plugins` installs into any Claude Code setup, and `coding-harness-eval` is designed to grade five different CLI agents — not just Claude Code.
 
