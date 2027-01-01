@@ -38,8 +38,8 @@ Fix or unlink a dead link rather than adding it to `lychee.toml`.
 
 [/developers/](https://qte77.github.io/developers/) lists them. Do not edit
 `llms.txt` by hand: change `.github/templates/llms.txt.tpl`, and a workflow
-opens a pull request with the new file. That pull request cannot be merged yet;
-see [#82](https://github.com/qte77/qte77.github.io/issues/82).
+opens a pull request with the new file. Because a bot opens it, its lint runs wait
+until a maintainer approves them on the pull request page.
 
 ## Theme
 
