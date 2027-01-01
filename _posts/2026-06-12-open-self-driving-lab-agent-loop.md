@@ -10,7 +10,7 @@ image: /images/agent-loop-diagram.png
 categories: [agents, ml, biolab, automation]
 ---
 
-**Update, 2027-01-01.** Two repos this post builds on are now archived and read-only: [`i3mega-pipettebot`][pipettebot] since 2026-09-17 and [`so101-biolab-automation`][so101] since 2026-11-24. The text below describes the state in June 2026.
+**Update, 2027-01-01.** Two repos this post builds on are now archived and read-only: [`i3mega-pipettebot`][pipettebot] since 2026-09-17 and [`so101-biolab-automation`][so101] since 2026-11-24. The text below describes the state in June 2026; a few details were corrected on the day of this update.
 
 **TL;DR.** We build autonomous, self-evaluating agent systems. We are now building the hardest version of that idea — an open, sub-$1k self-driving lab whose goal is a closed `perceive → decide → act → record` loop an agent runs unattended. Being honest about stage is part of the point: today the **motion layer ships** (a working pipetting gantry, hardware-validated — [`i3mega-pipettebot`][pipettebot]) and our **software-side evaluation framework is real** ([`Agents-eval`][agents-eval], archived June 2026); the **closed, agent-decided loop is the next step** — not a result we are reporting. This post is the thesis and the plan, with the one piece that already works. The AI scientist's missing half is not the science model; it is the agent: autonomous enough to execute, trustworthy enough to believe.
 

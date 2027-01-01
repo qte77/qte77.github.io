@@ -11,9 +11,9 @@ image: /images/agentic-harness-map.png
 categories: [agents, ai, eval, tooling]
 ---
 
-**Corrected on 2027-01-01.** The first version described the evaluator, the `ralphy` nodes and the quality benchmark as working; they were, and still are, in progress. It also called `cc-senses` fully on-device, which its optional edge-tts voice is not. Names, counts and two sources are updated as well.
+**Corrected on 2027-01-01.** The first version described the evaluator, the `ralphy` nodes and the quality benchmark as working; they were, and still are, in progress. It also called `cc-senses` fully on-device, which its optional edge-tts voice is not. Names and sources are updated, and the plugin and skill counts are removed.
 
-**TL;DR.** Over four months (Jan–Apr 2026) I built five open repos that turn Claude Code into an autonomous coding harness: a **loop** that implements stories test-first in parallel git worktrees ([`ralph-loop`][ralph]), a **plugin marketplace** that arms the agent with skills ([`claude-code-plugins`][plugins]), local-first **voice + vision** so it can speak, listen, and read a screen ([`cc-senses`][senses]), a way to **nest agent teams** by clearing Claude Code's own recursion guard ([`cc-recursive-team-mode`][recursion]), and a **deterministic evaluator**, still in progress, meant to grade five CLI coding agents head-to-head ([`coding-harness-eval`][eval]). All Apache-2.0. This post maps how they fit — with honest creation dates, not a tidy after-the-fact story.
+**TL;DR.** Over four months (Jan–Apr 2026) I started five open repos that turn Claude Code into an autonomous coding harness: a **loop** that implements stories test-first in parallel git worktrees ([`ralph-loop`][ralph]), a **plugin marketplace** that arms the agent with skills ([`claude-code-plugins`][plugins]), local-first **voice + vision** so it can speak, listen, and read a screen ([`cc-senses`][senses]), a way to **nest agent teams** by clearing Claude Code's own recursion guard ([`cc-recursive-team-mode`][recursion]), and a **deterministic evaluator**, still in progress, meant to grade five CLI coding agents head-to-head ([`coding-harness-eval`][eval]). All Apache-2.0. This post maps how they fit — with honest creation dates, not a tidy after-the-fact story.
 
 ![An open agentic coding harness — the Ralph loop at the center, armed by plugins, given voice and vision, nesting agent teams, with a deterministic evaluator in progress][harness-map]
 
@@ -100,9 +100,9 @@ The vocabulary for this kind of work mostly arrived *after* the work did — tho
 | Context engineering | [coined Jun 2025][ce-source] (Lütke, then Karpathy) | [`context-engineering-template`][ctx-template] — Jul 2025 | ~3 weeks after — fast adopt |
 | Ralph (the technique) | [coined Jul 2025][ralph-technique] (Huntley); hyped Dec 2025 (Anthropic plugin) | [`ralph-loop`][ralph] — Jan 2026 | adopted as it peaked — didn't lead |
 | Loop engineering (the term) | [in use by Jun 2026][loop-source] | `ralph-loop` — Jan 2026 | **~5 months before the earliest use we cite** |
-| Harness engineering | [Anthropic on agent harnesses][harness-source], Nov 2025; the term [in use by Apr 2026][harness-term] | the harness cluster — Jan–Apr 2026 | in lockstep |
+| Harness engineering | [Anthropic on agent harnesses][harness-source], Nov 2025; the term [in use by Mar 2026][harness-term] | the harness cluster — Jan–Apr 2026 | in lockstep |
 
-Not a priority claim — the ideas, and most of the words, were others'. The honest read is **cadence and faithfulness**: *context engineering* adopted within weeks of its coinage; *Ralph* (Huntley's, Jul 2025) implemented as it went mainstream — not before it; the broader *loop-engineering* practice shipped months before we found that phrase in use. Fast, faithful adoption, with the occasional genuine lead.
+Not a priority claim — the ideas, and most of the words, were others'. The honest read is **cadence and faithfulness**: *context engineering* adopted within weeks of its coinage; *Ralph* (Huntley's, Jul 2025) implemented as it went mainstream — not before it; the broader *loop-engineering* practice shipped months before we found that phrase in use. Fast, faithful adoption; in one case the work came before the earliest use of the phrase we found.
 
 ## Quick answers
 
@@ -148,7 +148,7 @@ Not a priority claim — the ideas, and most of the words, were others'. The hon
 [buzz-timeline]: /images/buzzwords-vs-builds.svg
 [ce-source]: https://addyo.substack.com/p/context-engineering-bringing-engineering
 [harness-source]: https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents
-[harness-term]: https://addyosmani.com/blog/agent-harness-engineering/
+[harness-term]: https://www.humanlayer.dev/blog/skill-issue-harness-engineering-for-coding-agents
 [loop-source]: https://addyosmani.com/blog/loop-engineering/
 [eval-posts]: /ai-agents-eval-comprehensive-analysis/
 [agentbeats-post]: /agentx-agentbeats-writeup/

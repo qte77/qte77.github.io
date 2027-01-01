@@ -11,7 +11,7 @@ categories: [biolab, automation, hardware, python]
 
 **Update, 2027-01-01.** [`i3mega-pipettebot`][repo] (since 2026-09-17) and its companion
 [`so101-biolab-automation`][so101] (since 2026-11-24) are archived and read-only. The text
-below describes the state in June 2026.
+below describes the state in June 2026; a few details were corrected on the day of this update.
 
 **TL;DR.** [`i3mega-pipettebot`][repo] turns a used [Anycubic][anycubic] i3
 Mega 3D printer plus a [DLAB][dlab] dPette+ electronic pipette into a
