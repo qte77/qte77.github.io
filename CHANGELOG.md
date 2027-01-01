@@ -66,6 +66,8 @@ Types of changes:
   change to screen readers and keeps the same width in all three states (#50).
 - `assets/theme.js`: the theme toggle still cycles through all three states when the browser blocks
   storage; before, every click gave Light.
+- `llms-txt.yaml` creates its commit through the GitHub API, so it is signed and the pull request
+  can be merged (#82).
 
 ## [1.0.0] - 2026-06-19
 
